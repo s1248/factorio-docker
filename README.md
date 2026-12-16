@@ -1,4 +1,4 @@
-# Factorio [![Docker Version](https://img.shields.io/docker/v/factoriotools/factorio?sort=semver)](https://hub.docker.com/r/factoriotools/factorio/) [![Docker Pulls](https://img.shields.io/docker/pulls/factoriotools/factorio.svg?maxAge=600)](https://hub.docker.com/r/factoriotools/factorio/) [![Docker Stars](https://img.shields.io/docker/stars/factoriotools/factorio.svg?maxAge=600)](https://hub.docker.com/r/factoriotools/factorio/)
+# Factorio [![Docker Version](https://img.shields.io/docker/v/s1248/factorio-server?sort=semver)](https://hub.docker.com/r/s1248/factorio-server/) [![Docker Pulls](https://img.shields.io/docker/pulls/s1248/factorio-server.svg?maxAge=600)](https://hub.docker.com/r/s1248/factorio-server/) [![Docker Stars](https://img.shields.io/docker/stars/s1248/factorio-server.svg?maxAge=600)](https://hub.docker.com/r/s1248/factorio-server/)
 
 > [!NOTE]
 > ARM64 images for Factorio 2.1 and newer run the native `linux-arm64` headless build. Older versions have no native build and run the x64 build under box64 emulation, which is experimental: expect crashes and lag if you try to run those on a raspberry pi.
