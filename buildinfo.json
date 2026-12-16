@@ -10,12 +10,12 @@
       "2.1.25"
     ]
   },
-  "2.1.27": {
-    "sha256": "a7e7741c623100edb9978887aa0c4d8512e7aeddfe7dd8f7373c2955bb5672af",
-    "sha256_arm64": "a37203fa3457e262955803d97fa97c6e7a8defe3f1fff8f1f7908209c4461104",
+  "2.1.28": {
+    "sha256": "5f207455970c4cfb9eee40c258c08122c7544a2b1f2bcf9d02bb94d901c33cbb",
+    "sha256_arm64": "6bae145cd0b43396a913be4c62f8e0d6b5a9a15fc4b90f169c76f962e5840fab",
     "tags": [
       "latest",
-      "2.1.27"
+      "2.1.28"
     ]
   }
 }
