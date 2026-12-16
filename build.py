@@ -49,7 +49,7 @@ def build_singlearch(build_dir, build_args, image_type="regular"):
 def push_singlearch(tags):
     for tag in tags:
         try:
-            subprocess.run(["docker", "push", f"factoriotools/factorio:{tag}"],
+            subprocess.run(["docker", "push", f"s1248/factorio-server:{tag}"],
                             check=True)
         except subprocess.CalledProcessError:
             print("Docker push failed")
@@ -65,7 +65,7 @@ def build_and_push(sha256, version, tags, push, multiarch, dockerfile="Dockerfil
         build_args.extend(["--build-arg", f"SHA256_ARM64={sha256_arm64}"])
     build_args.append(".")
     for tag in tags:
-        build_args.extend(["-t", f"factoriotools/factorio:{tag}"])
+        build_args.extend(["-t", f"s1248/factorio-server:{tag}"])
     
     image_type = "rootless" if "rootless" in dockerfile.lower() else "regular"
     
