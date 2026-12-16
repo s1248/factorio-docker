@@ -1,5 +1,8 @@
 name: Check Update
 
+permissions:
+  contents: write
+
 on:
   schedule:
     - cron: "0 * * * *"
@@ -8,7 +11,6 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
-    if: github.event_name != 'schedule' || github.repository == 'factoriotools/factorio-docker'
     outputs:
       sha: ${{ steps.update.outputs.sha }}
 
